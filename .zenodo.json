@@ -1,0 +1,45 @@
+{
+  "title": "pclabel: label plant point clouds voxel by voxel, starting from a model's guesses",
+  "description": "A labelling tool for plant point clouds. It opens a scan pre-labelled by any model (a plug-in run in a worker process), lets the user correct visible voxels with rectangle or polygon selection, a magic wand and single-key shortcuts, numbers plants and culms, counts ears, culms and plant bases with markers, and logs every action with time stamps. Label files keep the source point order and check it with a SHA-1. Readers for PLY, LAS/LAZ, NPZ, XYZ and PlantEye F600 group folders. Companion code of a paper in preparation.",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "publication_date": "2026-12-15",
+  "license": "bsd-3-clause",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Togeiro de Alckmin, G.",
+      "affiliation": "The University of Western Australia",
+      "orcid": "0000-0002-0665-9426"
+    }
+  ],
+  "keywords": [
+    "point cloud",
+    "annotation",
+    "labelling tool",
+    "human-in-the-loop",
+    "plant phenotyping",
+    "PlantEye",
+    "PySide6",
+    "PyVista"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "TODO-DOI-P5",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/00113844/cerealpc",
+      "relation": "isRequiredBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "TODO-DOI-DATASET",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Companion software of a paper in preparation. Acknowledgements: Plants were grown and phenotyped in the University of Western Australia Node of the Australian Plant Phenomics Network (APPN), using its PlantEye F600 (Phenospex) scanning platform. The APPN is a National Collaborative Research Infrastructure Strategy (NCRIS) initiative funded by the Commonwealth Government, the Western Australian Government and UWA. We thank InterGrain for providing the seed of wheat cv. Kestrel in kind. Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. Fields starting with TODO are filled in before publication."
+}

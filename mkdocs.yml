@@ -1,0 +1,29 @@
+site_name: pclabel
+site_description: Label plant point clouds voxel by voxel, starting from a model's guesses
+site_author: G. Togeiro de Alckmin
+copyright: G. Togeiro de Alckmin
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    primary: green
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Quick start: quickstart.md
+  - Interface tour: interface.md
+  - Keyboard reference: keys.md
+  - Label file formats: formats.md
+  - Plug-ins:
+      - Writing a reader: plugins/readers.md
+      - Writing a pre-label plug-in: plugins/prelabel.md
+  - PlantEye and cerealpc: cerealpc.md

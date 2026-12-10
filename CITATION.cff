@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "pclabel: label plant point clouds voxel by voxel, starting from a model's guesses"
+abstract: "A labelling tool for plant point clouds. It opens a scan pre-labelled by any model (a plug-in run in a worker process), lets the user correct visible voxels with rectangle or polygon selection, a magic wand and single-key shortcuts, numbers plants and culms, counts ears, culms and plant bases with markers, and logs every action with time stamps. Label files keep the source point order and check it with a SHA-1. Readers for PLY, LAS/LAZ, NPZ, XYZ and PlantEye F600 group folders. Companion code of a paper in preparation."
+type: software
+version: "0.2.0"
+date-released: "2026-12-15"
+license: BSD-3-Clause
+repository-code: "https://github.com/00113844/pclabel"
+# doi: TODO-DOI-PCLABEL   (Zenodo version DOI, added after the first release)
+authors:
+  - family-names: "Togeiro de Alckmin"
+    given-names: "G."
+    affiliation: "The University of Western Australia"
+    orcid: "https://orcid.org/0000-0002-0665-9426"
+keywords:
+  - point cloud
+  - annotation
+  - labelling tool
+  - human-in-the-loop
+  - plant phenotyping
+  - PlantEye
+  - PySide6
+  - PyVista
+preferred-citation:
+  type: article
+  title: "Companion paper in preparation (title to be announced)"
+  authors:
+    - family-names: "Togeiro de Alckmin"
+      given-names: "G."
+      affiliation: "The University of Western Australia"
+      orcid: "https://orcid.org/0000-0002-0665-9426"
+  # doi: TODO-DOI-P5
+  status: in-preparation
+  year: 2026
